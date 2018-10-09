@@ -22,7 +22,7 @@ Please execute the 'Cleanup' command.
 # 2、Error: Previous operation has not finished; 
 run 'cleanup' if it was interrupted
 
-## Solution: Use [https://raw.githubusercontent.com/scimence/SVN_Error/master/files/sqlite3.zip](unzip and put it to you project) to fix it
+## Solution: Use "[sqlite3.zip](https://raw.githubusercontent.com/scimence/SVN_Error/master/files/sqlite3.zip)" to fix it
 ![put it to you project dir .svn](https://raw.githubusercontent.com/scimence/SVN_Error/master/pics/repair2.png)
 
 input the command to Clean up
