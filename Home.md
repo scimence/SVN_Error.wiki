@@ -8,7 +8,7 @@ Working copy 'E:\GitHub\ChannelDemo' locked.
 'E:\GitHub\ChannelDemo' is already locked.
 Please execute the 'Cleanup' command.
 
-![.svn/wc.db has been locked](https://raw.githubusercontent.com/scimence/SVN_Error/master/Commit failed.png)
+![.svn/wc.db has been locked](https://raw.githubusercontent.com/scimence/SVN_Error/master/Commit_failed.png)
 
 
 ## Solution: Use DataBase Tool "[DB.Browser.for.SQLite-3.10.1-win64.exe](https://raw.githubusercontent.com/scimence/SVN_Error/master/files/DB.Browser.for.SQLite-3.10.1-win64.exe)" to solve it
@@ -26,7 +26,7 @@ run 'cleanup' if it was interrupted
 ![put it to you project dir .svn](https://raw.githubusercontent.com/scimence/SVN_Error/master/pics/repair2.png)
 
 input the command to Clean up
-![input "delet form work_queue;"](https://raw.githubusercontent.com/scimence/SVN_Error/master/pics/Commit failed clean up.png)
+![input "delet form work_queue;"](https://raw.githubusercontent.com/scimence/SVN_Error/master/pics/Commit_failed_clean up.png)
 
 
 
