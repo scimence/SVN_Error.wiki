@@ -26,6 +26,7 @@ run 'cleanup' if it was interrupted
 ![put it to you project dir .svn](https://raw.githubusercontent.com/scimence/SVN_Error/master/pics/repair2.png)
 
 input the command to Clean up
+
 ![input "delet form work_queue;"](https://raw.githubusercontent.com/scimence/SVN_Error/master/pics/Commit_failed_clean_up.png)
 
 
